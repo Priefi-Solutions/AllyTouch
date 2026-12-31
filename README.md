@@ -1,8 +1,12 @@
+# IMPORTANT: THIS REPO IS 100% VIBECODED. IT WORKS FOR ME BUT USE AT YOUR OWN RISK!!
+
 # ally-touchpad
 
 Macht eine Ecke des Touchscreens am **ROG Xbox Ally X** zu einem echten Touchpad, auch im
 **Steam-GameMode**. Standard: 50×50 mm unten rechts.
+
 (HINWEIS: Auf meinem XBOX ALLY X läuft CachyOS, es ist nicht für andere Betriebssysteme getestet)
+
 
 - **Touchpad-Bereich:** Zeiger bewegen, **antippen = Linksklick**, mit zwei Fingern tippen = Rechtsklick,
   mit zwei Fingern scrollen, Tippen-und-Ziehen. Die Mausbewegung ist relativ wie bei einem
