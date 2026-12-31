@@ -1,0 +1,14 @@
+[Unit]
+Description=Touchscreen corner as touchpad (ally-touchpad)
+Documentation=file:///usr/local/lib/ally-touchpad/README.md
+
+[Service]
+Type=simple
+EnvironmentFile=-/etc/ally-touchpad.conf
+ExecStartPre=-/usr/bin/modprobe uinput
+ExecStart=/usr/bin/python3 -I /usr/local/lib/ally-touchpad/ally_touchpad.py $ALLY_TOUCHPAD_ARGS
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

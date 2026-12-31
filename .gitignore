@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Lokale Konfiguration / Secrets
+*.local.conf
+.env
+
+# Logs & temporäre Dateien
+*.log
+*.tmp
+*.bak
+*~
+*.swp
+
+# Editor / Tools
+.vscode/
+.idea/
+.claude/settings.local.json
