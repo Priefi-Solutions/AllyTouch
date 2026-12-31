@@ -135,5 +135,3 @@ sudo libinput list-devices | grep -A3 ally-touchpad   # braucht: sudo pacman -S 
 
 - Die drei Finger der Umschalt-Geste kommen im Spiel an, bis die Geste auslöst (ca. 0,8 s).
 - Mit Gamescope bis 3.17 ist die Leistungsanzeige von Steam ausgeblendet, solange der Rahmen sichtbar ist.
-- Auf dem Ally selbst noch nicht getestet, nur die Logik (Tests), die Gerätetypen (udev) und das Overlay
-  (gegen einen X-Server). Tests: `python3 -m unittest -v`
